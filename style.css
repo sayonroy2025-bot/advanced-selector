@@ -1,0 +1,52 @@
+body {
+    font-family:'arial', sans-sherif, 'tahoma';
+    background-color: white;
+    color: antiquewhite;
+}
+h1 {
+    color: aqua;
+}
+/*Attribute Selector*/
+a {
+    color: antiquewhite;
+    text-decoration: none;
+}
+a:hover {
+    color: brown;
+}
+/*child selector*/
+ul>li {
+    font-weight:  bold;
+}
+/*siblind selector */
+h1+p {
+    background-color: aqua;
+    padding: 10px;
+     border-radius: 5px;
+}
+/* :hover pseudo-class */
+ul li:hover {
+    color: aqua;
+}
+/* :nth-child(n) pseudo-class */
+ul li:nth-child(3) {
+    background-color: bisque;
+}
+/* ::before Pseudo-element */
+ul li::before {
+    content: "🚀" ;
+}
+    
+    /*after pseudo-element */
+    a::after {
+        content: "🌌";
+    }
+        /* ::first-letter psuedo-element */
+        p::first -letter {
+            font-size: 200%;
+            color:blue
+        }
+
+
+    
+    
